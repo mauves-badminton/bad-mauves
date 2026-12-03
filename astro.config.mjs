@@ -5,7 +5,7 @@ import vue from '@astrojs/vue';
 // https://astro.build/config
 export default defineConfig({
     integrations: [vue()],
-    site: 'https://beb97.github.io',
+    site: 'https://lesfousduvolant.org',
     base: '/bad-mauves/',
     fonts: [{
         provider: fontProviders.local(),

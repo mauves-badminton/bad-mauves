@@ -11,7 +11,7 @@ body {
     width: 100vw;
     min-height: 100vh;
     font-size: 20px;
-    cursor: url("/bad-mauves/cursor.svg") 0 0, auto;
+    cursor: url("/cursor.svg") 0 0, auto;
     font-family: var(--font-default), "Inter", sans-serif;
     font-weight: 300;
     color: var(--color-text);
@@ -56,7 +56,7 @@ a {
 
 a:hover,
 button:hover {
-    cursor: url("/bad-mauves/cursor_hover.svg") 0 0, pointer;
+    cursor: url("/cursor_hover.svg") 0 0, pointer;
 }
 
 h1 {
