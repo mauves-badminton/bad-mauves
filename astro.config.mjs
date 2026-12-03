@@ -6,7 +6,6 @@ import vue from '@astrojs/vue';
 export default defineConfig({
     integrations: [vue()],
     site: 'https://lesfousduvolant.org',
-    base: '/bad-mauves/',
     fonts: [{
         provider: fontProviders.local(),
         name: "Raleway",
