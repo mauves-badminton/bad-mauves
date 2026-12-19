@@ -11,7 +11,7 @@ export const infos : InfoLink[] = [
         lien: '/infos/horaires',
     },
     {
-        logo: 'stadium️',
+        logo: 'stadium',
         nom: "Salle",
         lien: '/infos/salle',
     },
