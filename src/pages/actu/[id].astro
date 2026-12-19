@@ -3,6 +3,7 @@ import Layout from '@layouts/Layout.astro';
 import {type CollectionEntry, getCollection, render} from 'astro:content';
 import {withBase} from "@utils/paths.ts";
 import ButtonBack from "@components/info/ButtonBack.astro";
+import { Image } from 'astro:assets';
 
 interface Props {
     article: CollectionEntry<'actu'>;
@@ -47,8 +48,11 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
                     ))}
                 </div>
         )}
-        <div class="card v">
+        <div class="card v article-content">
             <Content />
+            {article.data.image && (
+                <Image src={article.data.image.url} alt={article.data.image.alt} width={590} />
+            )}
         </div>
     </article>
 </Layout>
@@ -59,5 +63,15 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
         border: 1px solid var(--color-primary);
         border-radius: var(--border-radius);
         padding: 0.2rem;
+    }
+
+    .article-content {
+        gap: 1em;
+        padding: 1em;
+    }
+
+    .article-content :global(a) {
+        text-decoration: underline;
+        word-break: break-all;
     }
 </style>

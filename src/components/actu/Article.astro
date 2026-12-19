@@ -1,12 +1,14 @@
 ---
-import {withBase} from "@utils/paths.ts";
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
 interface Props {
     title: string;
     description: string;
     url: string;
     date: string;
-    image: {
-        url: string;
+    image?: {
+        url: ImageMetadata;
         alt: string;
     };
     auteur: string;
@@ -24,11 +26,9 @@ const formattedAuthor = auteur
     .filter(Boolean)
     .map((part) => part[0]?.toUpperCase())
     .join(" ");
-
 ---
 
 <section class="card button bordered">
-
     <a class="card h blog_item" href={url}>
         <div class="card__info v">
             <time class="card__info">{formattedAuthor}</time>
@@ -38,14 +38,13 @@ const formattedAuthor = auteur
             <h2>{title}</h2>
             <p>{description}</p>
         </div>
-        <!--<div>-->
-        <!--    <img src={withBase(image.url)} width="200" alt={image.alt} />-->
-        <!--</div>-->
+        {image && (
+            <Image class="blog_item__img" src={image.url} alt={image.alt} width={200} />
+        )}
     </a>
 </section>
 
 <style>
-
     .blog_item {
         background: linear-gradient(135deg, var(--color-active), transparent);
     }
@@ -57,5 +56,16 @@ const formattedAuthor = auteur
 
     .card__titre {
         font-size: 0.8rem;
+    }
+
+    /* Plus spécifique que "article img" de main.css, qui l'étirerait à 590px */
+    .blog_item :global(.blog_item__img) {
+        width: 90px;
+        height: 90px;
+        max-width: none;
+        object-fit: cover;
+        border-radius: var(--border-radius);
+        flex-shrink: 0;
+        margin: 0.5em;
     }
 </style>
