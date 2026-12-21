@@ -1,6 +1,6 @@
 ---
-import { Image } from 'astro:assets';
-import type { ImageMetadata } from 'astro';
+import {Image} from 'astro:assets';
+import type {ImageMetadata} from 'astro';
 
 interface Props {
     title: string;
@@ -18,7 +18,8 @@ const {title, description, url, date, auteur, image} = Astro.props;
 
 const formattedDate = new Date(date).toLocaleDateString("fr-FR", {
     day: "2-digit",
-    month: "short",
+    month: "2-digit",
+    // month: "short",
 });
 
 const formattedAuthor = auteur
@@ -28,44 +29,61 @@ const formattedAuthor = auteur
     .join(" ");
 ---
 
-<section class="card button bordered">
+<section class="card bordered">
     <a class="card h blog_item" href={url}>
-        <div class="card__info v">
-            <time class="card__info">{formattedAuthor}</time>
-            <time class="card__info" datetime={date}>{formattedDate}</time>
-        </div>
+        {image && (
+                <div class="v card__titre">
+                    <Image class="blog_item__img" src={image.url} alt={image.alt} width={200}/>
+                </div>
+        )}
+
         <div class="card__content">
             <h2>{title}</h2>
             <p>{description}</p>
         </div>
-        {image && (
-            <Image class="blog_item__img" src={image.url} alt={image.alt} width={200} />
-        )}
+        <time class="blog_date" datetime={date}>{formattedDate}</time>
     </a>
 </section>
 
-<style>
-    .blog_item {
-        background: linear-gradient(135deg, var(--color-active), transparent);
-    }
+<style scoped>
 
     .card {
+        background: linear-gradient(135deg, var(--color-active), transparent);
         width: 90vw;
         max-width: 400px;
+        transition: color 1s ease;
+    }
+
+    .card__titre {
+        background-color: transparent;
+    }
+
+    .blog_item {
+        position: relative;
+    }
+
+    .blog_date {
+        float: right;
+        position: absolute;
+        font-size: 0.6rem;
+        top: 0;
+        right: 0.5em;
+    }
+
+    .card:hover {
+        transition: color 1s ease;
+        background: linear-gradient(135deg, var(--color-active), var(--color-primary));
     }
 
     .card__titre {
         font-size: 0.8rem;
     }
 
-    /* Plus spécifique que "article img" de main.css, qui l'étirerait à 590px */
-    .blog_item :global(.blog_item__img) {
+    .blog_item__img {
         width: 90px;
         height: 90px;
-        max-width: none;
         object-fit: cover;
         border-radius: var(--border-radius);
         flex-shrink: 0;
-        margin: 0.5em;
     }
 </style>

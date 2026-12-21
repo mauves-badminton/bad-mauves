@@ -33,31 +33,28 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
         <a href={withBase("/actu")}>
         <h1>{article.data.title}</h1>
         </a>
-        <div class="card bordered h">
-            <div>
-                <time class="card__content" datetime={article.data.date.toISOString()}>{formattedDate}</time>
-            </div>
-            <div class="card__content">
-                <span>{article.data.author}</span>
-            </div>
-        </div>
-        {article.data.tags.length > 0 && (
-                <div class="cards">
-                    {article.data.tags.map((tag) => (
-                            <span class="tag">{tag}</span>
-                    ))}
+        <div class="h">
+            <div class="card h bordered">
+                <time class="card__titre" datetime={article.data.date.toISOString()}>{formattedDate}</time>
+                <div class="card__content">
+                    <span>{article.data.author}</span>
                 </div>
-        )}
-        <div class="card v article-content">
+            </div>
+            <!--<Tags tags={article.data.tags} />-->
+        </div>
+
+        <div class="article-content v">
             <Content />
+        </div>
+        <div class="card bordered">
             {article.data.image && (
-                <Image src={article.data.image.url} alt={article.data.image.alt} width={590} />
+                    <Image src={article.data.image.url} alt={article.data.image.alt} width={590} />
             )}
         </div>
     </article>
 </Layout>
 
-<style>
+<style scoped>
     .tag {
         color: var(--color-primary);
         border: 1px solid var(--color-primary);
@@ -66,8 +63,14 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
     }
 
     .article-content {
-        gap: 1em;
+        gap: 0.5rem;
         padding: 1em;
+        text-justify: auto;
+    }
+
+    :global(p){
+        text-justify: distribute ;
+        text-align: justify;
     }
 
     .article-content :global(a) {

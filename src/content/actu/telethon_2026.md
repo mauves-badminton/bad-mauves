@@ -1,6 +1,6 @@
 ---
 title: "AFM Téléthon 2026"
-description: "Tournoi Téléthon 2026 le samedi 23 janvier 2027"
+description: "Tournoi samedi 23 janvier 2027"
 date: 2026-12-19
 author: "Le bureau"
 tags: ["actu"]
