@@ -8,7 +8,7 @@ import InfoCard from "@components/info/InfoCard.astro";
     <article>
         <ButtonBack target="/infos"/>
         <div class="card" id="page_title">
-            <InfoCard logo="gavel" , nom="régles" , lien="/infos"></InfoCard>
+            <InfoCard logo="gavel" , nom="Régles" , lien="/infos"></InfoCard>
         </div>
         <div class="card">
             <a href="https://www.ffbad.org/lafederation-textes-officiels-le-guide-du-badminton">Version complète téléchargeable ICI</a>
@@ -34,10 +34,10 @@ import InfoCard from "@components/info/InfoCard.astro";
                 <summary>Set</summary>
                     <p>Un set est constitué d'échanges entre les 2 camps.</p>
                     <p>Le camp gagnant un échange ajoute un point à son score.</p>
-                    <p>La première camp rendu à 15 points (avec au minimum 2 points d'écart) remporte le set.</p>
+                    <p>Le premier camp à 15 points (avec au minimum 2 points d'écart) remporte le set.</p>
                     <ul>
-                        <li>A 14 égalité, le set est prolongé: c'est le camp qui mène avec 2 points d'écart qui remporte le set.</li>
-                        <li>A 20 égalité, le premier camp marquant le 21ème point gagne le set.</li>
+                        <li>À 14 égalité, le set est prolongé: c'est le camp qui mène avec 2 points d'écart qui remporte le set.</li>
+                        <li>À 20 égalité, le premier camp marquant le 21e point gagne le set.</li>
                     </ul>
                     <p>Le camp gagnant un set sert en premier dans le set suivant.</p>
                 </details>
@@ -45,7 +45,7 @@ import InfoCard from "@components/info/InfoCard.astro";
             <section class="card bordered">
                 <details name="rules">
                     <summary>Echange</summary>
-                    <p>Un échange est la suite de frappe du volant entre le camp "serveur" et le camp "receveur".</p>
+                    <p>Un échange est la suite de frappes du volant entre le camp "serveur" et le camp "receveur".</p>
                     <p>Un échange commence dès que le serveur frappe le volant pour effectuer le service.</p>
                     <p>Le camp qui gagne l’échange marque un point.</p>
                     <ul>
@@ -58,21 +58,24 @@ import InfoCard from "@components/info/InfoCard.astro";
             <section class="card bordered">
                 <details name="rules">
                     <summary>Services</summary>
-                    <p>La position du serveur dépend du score.</p>
+                    <p>La position du serveur dépend du score :</p>
                     <ul>
-                        <li>Quand le score est pair le serveur sert à droite. (0 est pair)</li>
-                        <li>Quand le score est impair le serveur il sert à gauche.</li>
+                        <li>Quand le score est pair le serveur sert à droite.</li>
+                        <li>Quand le score est impair le serveur sert à gauche.</li>
                     </ul>
-                    <p>Si le serveur gagne l’échange</p>
+                    <br/>
+                    <p>Si le serveur gagne l’échange :</p>
                     <ul>
                         <li>il marque le point</li>
                         <li>le même serveur sert depuis l’autre zone de service</li>
                     </ul>
-                    <p>Si le receveur gagne l’échange</p>
+                    <br/>
+                    <p>Si le receveur gagne l’échange :</p>
                     <ul>
                         <li>il marque le point</li>
                         <li>il prend le service</li>
                     </ul>
+                    <br/>
                     <p>Les joueurs ne changent pas de zones de service tant qu’ils ne marquent pas de point sur leur propre service.</p>
                     <p>Les joueurs peuvent se placer où ils veulent à l'intérieur de leurs demi-terrains respectifs et ne doivent pas gêner le serveur ni le receveur.</p>
                     <hr/>
@@ -116,11 +119,11 @@ import InfoCard from "@components/info/InfoCard.astro";
             <section class="card bordered">
                 <details name="rules">
                     <summary>Fautes</summary>
-                    <p>Les situations constituants une faute </p>
+                    <p>Les situations constituant une faute sont :</p>
                 <ul>
                     <li>le volant tombe en dehors des limites du terrain (un volant dont la base tombe sur la ligne est bon).</li>
                     <li>la raquette ou les vêtements d'un joueur touchent le filet alors que le volant est en jeu.</li>
-                    <li>le joueur frappe le volant au dessus du filet dans le camp adverse (on peut toutefois, "suivre" le volant par-dessus le filet avec sa raquette au cours de l'exécution d'un coup).</li>
+                    <li>le joueur frappe le volant au-dessus du filet dans le camp adverse (on peut toutefois, "suivre" le volant par-dessus le filet avec sa raquette au cours de l'exécution d'un coup).</li>
                     <li>le volant est porté puis lancé lors de l'exécution d'un coup.</li>
                     <li>le volant est frappé deux fois par la même équipe (deux frappes dans le même geste sont autorisées).
                     </li>
@@ -136,7 +139,7 @@ import InfoCard from "@components/info/InfoCard.astro";
             <section class="card bordered">
                 <details name="rules">
                     <summary>Volant en jeu</summary>
-                    <p>Le volant est considéré "en jeu" depuis le moment où il quitte la raquette du serveur jusqu'à ce que:</p>
+                    <p>Le volant est considéré "en jeu" depuis le moment où il quitte la raquette du serveur jusqu'à ce que :</p>
                 <ul>
                     <li>il touche le sol.</li>
                     <li>il touche la toiture ou les murs latéraux.</li>
@@ -144,7 +147,7 @@ import InfoCard from "@components/info/InfoCard.astro";
                     <li>il touche le filet ou un poteau et commence à tomber vers la surface du terrain du côté du joueur qui a frappé le volant.
                     </li>
                 </ul>
-                <p>Note: un volant qui touche le filet lors du service mais continue sa trajectoire par dessus est bon sous réserve qu'il arrive dans la zone de service.</p>
+                <p>Note: un volant qui touche le filet lors du service mais continue sa trajectoire par-dessus est bon sous réserve qu'il arrive dans la zone de service.</p>
                 </details>
             </section>
         </section>
