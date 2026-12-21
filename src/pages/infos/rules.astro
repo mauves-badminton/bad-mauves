@@ -7,76 +7,75 @@ import InfoCard from "@components/info/InfoCard.astro";
 <Layout>
     <article>
         <ButtonBack target="/infos"/>
-        <div class="cards">
+        <div class="card" id="page_title">
             <InfoCard logo="gavel" , nom="régles" , lien="/infos"></InfoCard>
         </div>
-        <section class="card">
+        <div class="card">
             <a href="https://www.ffbad.org/lafederation-textes-officiels-le-guide-du-badminton">Version complète téléchargeable ICI</a>
-        </section>
+        </div>
 
-        <section class="card bordered">
-            <details>
-                <summary>Match</summary>
-                <p>Un match se joue au meilleur de trois sets en 15 points.</p>
-                <p>Le camp qui, le premier, remporte 2 sets, gagne le match.</p>
-                <p>Pour commencer un match réaliser un tirage au sort avec un volant (le "Toss").</p>
-                <p>Le camp qui remporte le Toss doit choisir :</p>
-                <ul>
-                    <li>soit de servir ou recevoir en premier.</li>
-                    <li>soit le côté du terrain sur lequel jouer.</li>
-                </ul>
-                <p> Le perdant peut décider de l'option restante.</p>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-            <summary>Set</summary>
-                <p>Un set est constitué d'échanges entre les 2 camps.</p>
-                <p>Le camp gagnant un échange ajoute un point à son score.</p>
-                <p>La première camp rendu à 15 points (avec au minimum 2 points d'écart) remporte le set.</p>
-                <ul>
-                    <li>A 14 égalité, le set est prolongé: c'est le camp qui mène avec 2 points d'écart qui remporte le set.</li>
-                    <li>A 20 égalité, le premier camp marquant le 21ème point gagne le set.</li>
-                </ul>
-                <p>Le camp gagnant un set sert en premier dans le set suivant.</p>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-                <summary>Echange</summary>
-                <p>Un échange est la suite de frappe du volant entre le camp "serveur" et le camp "receveur".</p>
-                <p>Un échange commence dès que le serveur frappe le volant pour effectuer le service.</p>
-                <p>Le camp qui gagne l’échange marque un point.</p>
-                <ul>
-                    <li>Si le volant tombe dans le terrain adverse, le camp qui l’a frappé gagne l’échange.</li>
-                    <li>Si un joueur commet une faute, le camp adverse gagne l’échange.</li>
-                    <li>En cas de let, l’échange est arrêté et rejoué sans point marqué.</li>
-                </ul>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-                <summary>Services</summary>
-                <p>La position du serveur dépend du score.</p>
-                <ul>
-                    <li>Quand le score est pair le serveur sert à droite. (0 est pair)</li>
-                    <li>Quand le score est impair le serveur il sert à gauche.</li>
-                </ul>
-                <p>Si le serveur gagne l’échange</p>
-                <ul>
-                    <li>il marque le point</li>
-                    <li>le même serveur sert depuis l’autre zone de service</li>
-                </ul>
-                <p>Si le receveur gagne l’échange</p>
-                <ul>
-                    <li>il marque le point</li>
-                    <li>il prend le service</li>
-                </ul>
-                <p>Les joueurs ne changent pas de zones de service tant qu’ils ne marquent pas de point sur leur propre service.</p>
-                <p>Les joueurs peuvent se placer où ils veulent à l'intérieur de leurs demi-terrains respectifs et ne doivent pas gêner le serveur ni le receveur.</p>
-
-                <details>
-                    <summary>Obligations du serveur</summary>
+        <section class="cards">
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Match</summary>
+                    <p>Un match se joue au meilleur de trois sets en 15 points.</p>
+                    <p>Le camp qui, le premier, remporte 2 sets, gagne le match.</p>
+                    <p>Pour commencer un match réaliser un tirage au sort avec un volant (le "Toss").</p>
+                    <p>Le camp qui remporte le Toss doit choisir :</p>
+                    <ul>
+                        <li>soit de servir ou recevoir en premier.</li>
+                        <li>soit le côté du terrain sur lequel jouer.</li>
+                    </ul>
+                    <p> Le perdant peut décider de l'option restante.</p>
+                </details>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                <summary>Set</summary>
+                    <p>Un set est constitué d'échanges entre les 2 camps.</p>
+                    <p>Le camp gagnant un échange ajoute un point à son score.</p>
+                    <p>La première camp rendu à 15 points (avec au minimum 2 points d'écart) remporte le set.</p>
+                    <ul>
+                        <li>A 14 égalité, le set est prolongé: c'est le camp qui mène avec 2 points d'écart qui remporte le set.</li>
+                        <li>A 20 égalité, le premier camp marquant le 21ème point gagne le set.</li>
+                    </ul>
+                    <p>Le camp gagnant un set sert en premier dans le set suivant.</p>
+                </details>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Echange</summary>
+                    <p>Un échange est la suite de frappe du volant entre le camp "serveur" et le camp "receveur".</p>
+                    <p>Un échange commence dès que le serveur frappe le volant pour effectuer le service.</p>
+                    <p>Le camp qui gagne l’échange marque un point.</p>
+                    <ul>
+                        <li>Si le volant tombe dans le terrain adverse, le camp qui l’a frappé gagne l’échange.</li>
+                        <li>Si un joueur commet une faute, le camp adverse gagne l’échange.</li>
+                        <li>En cas de let, l’échange est arrêté et rejoué sans point marqué.</li>
+                    </ul>
+                </details>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Services</summary>
+                    <p>La position du serveur dépend du score.</p>
+                    <ul>
+                        <li>Quand le score est pair le serveur sert à droite. (0 est pair)</li>
+                        <li>Quand le score est impair le serveur il sert à gauche.</li>
+                    </ul>
+                    <p>Si le serveur gagne l’échange</p>
+                    <ul>
+                        <li>il marque le point</li>
+                        <li>le même serveur sert depuis l’autre zone de service</li>
+                    </ul>
+                    <p>Si le receveur gagne l’échange</p>
+                    <ul>
+                        <li>il marque le point</li>
+                        <li>il prend le service</li>
+                    </ul>
+                    <p>Les joueurs ne changent pas de zones de service tant qu’ils ne marquent pas de point sur leur propre service.</p>
+                    <p>Les joueurs peuvent se placer où ils veulent à l'intérieur de leurs demi-terrains respectifs et ne doivent pas gêner le serveur ni le receveur.</p>
+                    <hr/>
                     <p>Le serveur doit:</p>
                     <ul>
                         <li>garder une partie de ses 2 pieds en position stationnaire au sol.</li>
@@ -86,120 +85,134 @@ import InfoCard from "@components/info/InfoCard.astro";
                         </li>
                         <li>avoir la raquette qui avance en permanence (pas d'arrêt ni de retour en arrière)</li>
                     </ul>
-                </details>
-                <details>
-                    <summary>Obligations du receveur</summary>
                     <p>Le receveur ne doit pas bouger jusqu'à ce que le serveur ait frappé le volant.</p>
+                    <hr/>
+                    <p>En cas d'erreur au service :</p>
+                    <p>Serveur ou receveur dans la mauvaise zone de service, 3 options :</p>
+                    <ol>
+                        <li>Le service suivant a déjà été joué :  Le score reste acquis et les joueurs resteront en "mauvaise position".</li>
+                        <li>La personne qui a fait l'erreur gagne l'échange : Corriger le placement et rejouer le point ("let").</li>
+                        <li>La personne qui a fait la faute perd l'échange : Le score reste acquis, dans ce cas, les joueurs resteront en "mauvaise position" jusqu'à la fin du set.</li>
+                    </ol>
+
                 </details>
-                <details>
-                <summary>Erreur de placement</summary>
-                <p>Serveur ou receveur dans la mauvaise zone de service</p>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Let</summary>
+                <p>Un arrêt de l'échange (let) est annoncé par l'arbitre ou par un joueur pour stopper le jeu.</p>
+                <p>Le let annule l'échange en cours (sans attribuer de point) et fait rejouer le service par le même serveur.</p>
+                    <p>Il y a let si :</p>
                 <ul>
-                    <li>Option 1 : Le service suivant a déjà été joué :  Le score reste acquis et les joueurs resteront en "mauvaise position".</li>
-                    <li>Option 2 : La personne qui a fait l'erreur gagne l'échange : Corriger le placement et rejouer le point ("let").</li>
-                    <li>Option 3 : La personne qui a fait la faute perd l'échange : Le score reste acquis, dans ce cas, les joueurs resteront en "mauvaise position" jusqu'à la fin du set.</li>
+                    <li>le serveur ou le receveur est mal placé et gagne l'échange.</li>
+                    <li>le serveur sert avant que le receveur ne soit prêt.</li>
+                    <li>il se produit une interférence extérieure (un volant d'un autre court arrive sur le terrain).</li>
+                    <li>le volant franchit le filet et y reste suspendu (sauf au service).</li>
+                    <li>le bouchon du volant est détruit au cours de l'échange.</li>
+                    <li>un événement imprévu ou accidentel se produit.</li>
                 </ul>
-            </details>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-                <summary>Let</summary>
-            <p>Un arrêt de l'échange (let) est annoncé par l'arbitre ou par un joueur pour stopper le jeu.</p>
-                <p>Il y a « let » si :</p>
-            <ul>
-                <li>le serveur ou le receveur est mal placé et gagne l'échange.</li>
-                <li>le serveur sert avant que le receveur ne soit prêt.</li>
-                <li>il se produit une interférence extérieure (un volant d'un autre court arrive sur le terrain).</li>
-                <li>le volant franchit le filet et y reste suspendu (sauf au service).</li>
-                <li>le bouchon du volant est détruit au cours de l'échange.</li>
-                <li>un événement imprévu ou accidentel se produit.</li>
-            </ul>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-                <summary>Fautes</summary>
-                <p>Les situations constituants une faute </p>
-            <ul>
-                <li>le volant tombe en dehors des limites du terrain (un volant dont la base tombe sur la ligne est bon).</li>
-                <li>la raquette ou les vêtements d'un joueur touchent le filet alors que le volant est en jeu.</li>
-                <li>le joueur frappe le volant au dessus du filet dans le camp adverse (on peut toutefois, "suivre" le volant par-dessus le filet avec sa raquette au cours de l'exécution d'un coup).</li>
-                <li>le volant est porté puis lancé lors de l'exécution d'un coup.</li>
-                <li>le volant est frappé deux fois par la même équipe (deux frappes dans le même geste sont autorisées).
-                </li>
-                <li>le volant touche le corps ou les vêtements d'un joueur, la toiture ou toute chose en dehors du terrain.</li>
-                <li>le joueur change la vitesse du volant, a une conduite offensante, ou persiste après avoir reçu un avertissement (pénalité: perte du service ou un point à l'adversaire).</li>
-                <li>le partenaire du receveur renvoie le service.</li>
-                <li>le serveur, en essayant de servir, manque le volant.</li>
-                <li>il touche le filet ou un poteau et commence à tomber vers la surface du terrain du côté du joueur qui a frappé le volant.
-                </li>
-            </ul>
-            </details>
-        </section>
-        <section class="card bordered">
-            <details>
-                <summary>Volant en jeu</summary>
-                <p>Le volant est considéré "en jeu" depuis le moment où il quitte la raquette du serveur jusqu'à ce que:</p>
-            <ul>
-                <li>il touche le sol.</li>
-                <li>il touche la toiture ou les murs latéraux.</li>
-                <li>il touche le corps ou les vêtements d'un joueur.</li>
-                <li>il touche le filet ou un poteau et commence à tomber vers la surface du terrain du côté du joueur qui a frappé le volant.
-                </li>
-            </ul>
-            <p>Note: un volant qui touche le filet lors du service mais continue sa trajectoire par dessus est bon sous réserve qu'il arrive dans la zone de service.</p>
-            </details>
+                </details>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Fautes</summary>
+                    <p>Les situations constituants une faute </p>
+                <ul>
+                    <li>le volant tombe en dehors des limites du terrain (un volant dont la base tombe sur la ligne est bon).</li>
+                    <li>la raquette ou les vêtements d'un joueur touchent le filet alors que le volant est en jeu.</li>
+                    <li>le joueur frappe le volant au dessus du filet dans le camp adverse (on peut toutefois, "suivre" le volant par-dessus le filet avec sa raquette au cours de l'exécution d'un coup).</li>
+                    <li>le volant est porté puis lancé lors de l'exécution d'un coup.</li>
+                    <li>le volant est frappé deux fois par la même équipe (deux frappes dans le même geste sont autorisées).
+                    </li>
+                    <li>le volant touche le corps ou les vêtements d'un joueur, la toiture ou toute chose en dehors du terrain.</li>
+                    <li>le joueur change la vitesse du volant, a une conduite offensante, ou persiste après avoir reçu un avertissement (pénalité: perte du service ou un point à l'adversaire).</li>
+                    <li>le partenaire du receveur renvoie le service.</li>
+                    <li>le serveur, en essayant de servir, manque le volant.</li>
+                    <li>il touche le filet ou un poteau et commence à tomber vers la surface du terrain du côté du joueur qui a frappé le volant.
+                    </li>
+                </ul>
+                </details>
+            </section>
+            <section class="card bordered">
+                <details name="rules">
+                    <summary>Volant en jeu</summary>
+                    <p>Le volant est considéré "en jeu" depuis le moment où il quitte la raquette du serveur jusqu'à ce que:</p>
+                <ul>
+                    <li>il touche le sol.</li>
+                    <li>il touche la toiture ou les murs latéraux.</li>
+                    <li>il touche le corps ou les vêtements d'un joueur.</li>
+                    <li>il touche le filet ou un poteau et commence à tomber vers la surface du terrain du côté du joueur qui a frappé le volant.
+                    </li>
+                </ul>
+                <p>Note: un volant qui touche le filet lors du service mais continue sa trajectoire par dessus est bon sous réserve qu'il arrive dans la zone de service.</p>
+                </details>
+            </section>
         </section>
     </article>
 </Layout>
 
 <style>
-    article {
-        gap: 1em;
-        text-align: left;
-        align-items: start;
-    }
 
-    details, summary {
-        width: 100%;
-        box-sizing: border-box;
+    article {
+        align-items: stretch;
     }
 
     details {
-        padding: 10px;
+        width: 100%;
+        box-sizing: border-box;
+        interpolate-size: allow-keywords;
+        transition: width 250ms ease;
     }
 
-    section {
-        align-items: start;
-        justify-content: start;
+    summary {
+        transition-duration: 1s;
+        border-radius: var(--border-radius);
         width: 100%;
+        text-align: center;
+        padding: 0.5rem;
+    }
+
+    details::details-content {
+        text-justify: distribute ;
+        text-align: justify;
+        padding: 0 0.5rem;
+        block-size: 0;
+        transition: content-visibility, block-size;
+        transition-duration: 250ms;
+        transition-behavior: allow-discrete;
+        overflow: hidden;
+    }
+
+
+    details summary::marker {
+        content: '';
+    }
+
+    .cards {
+        align-items: stretch;
     }
 
     li {
         margin-left: 1rem;
     }
 
-    li, summary {
-        text-justify: distribute ;
-        text-align: justify;
-    }
-
     details[open] summary ~ * {
-        margin-bottom: 10px;
         animation: sweep .5s ease-in-out;
     }
 
-    details[open] > summary{
-        background-color: var(--color-border);
-        color: var(--color-active);
-        margin-bottom: 10px;
-        border-radius: var(--border-radius);
+    details[open]::details-content {
+        padding: 0.5rem;
+        block-size: auto;
     }
 
+    details[open] > summary{
+        transition-duration: 0.1s;
+        background-color: var(--color-border);
+        color: var(--color-active);
+    }
 
     @keyframes sweep {
-        0%    {opacity: 0; margin-left: -10px}
-        100%  {opacity: 1; margin-left: 0}
+        0%    {opacity: 0;}
+        100%  {opacity: 1;}
     }
 </style>

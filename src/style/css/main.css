@@ -32,6 +32,7 @@ main {
     max-width: 600px;
     position: relative;
     margin: 0 auto;
+    padding: 0.5rem;
 }
 
 article {
@@ -75,9 +76,10 @@ article img {
 }
 
 p {
-    /*font-size: 0.8rem;*/
+    font-size: 1rem;
     text-justify: distribute ;
     text-align: justify;
+    padding: 0.4rem 0;
 }
 
 #background {

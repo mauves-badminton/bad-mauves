@@ -43,14 +43,14 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
             <!--<Tags tags={article.data.tags} />-->
         </div>
 
-        <div class="article-content v">
+        <section class="article-content v">
             <Content />
-        </div>
-        <div class="card bordered">
-            {article.data.image && (
-                    <Image src={article.data.image.url} alt={article.data.image.alt} width={590} />
-            )}
-        </div>
+        </section>
+        {article.data.image && (
+                <section class="card bordered">
+                    <Image src={article.data.image.url} alt={article.data.image.alt} width={590}/>
+                </section>
+        )}
     </article>
 </Layout>
 
@@ -60,12 +60,6 @@ const formattedDate = article.data.date.toLocaleDateString('fr-FR', {
         border: 1px solid var(--color-primary);
         border-radius: var(--border-radius);
         padding: 0.2rem;
-    }
-
-    .article-content {
-        gap: 0.5rem;
-        padding: 1em;
-        text-justify: auto;
     }
 
     :global(p){
